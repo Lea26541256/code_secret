@@ -82,3 +82,13 @@ Pour reproduire les tests du navigateur : installer facultativement Playwright h
 Le jeu et l'API ont été testés par un camarade, aucun bug constaté.
 
 J1 : 20 novembre 2026 au soir, tag `jalon-1`, Word avec les deux liens et le tag, sans vidéo. J2 : 18 décembre 2026 au soir, tag `final`, Word et vidéo séparée. Les heures précises sont celles de Cyberlearn. Le tag final doit correspondre à la version effectivement remise après ajout des preuves personnelles. Aucune conversation, vidéo ou clé n’est publiée dans le dépôt.
+
+## Changement apporter
+
+Changement : Le fichier AGENTS.md a été modifié afin de demander à l'IA de limiter les modifications à la demande en cours. Cela permet d'éviter les modifications incongrues.
+
+Etat avant changement : Un fichier AGENTS.md qui ne cadrait pas suffisamment l'IA. 
+
+Etat après changement : Un fichier AGENTS.md satisfaisant.
+
+
